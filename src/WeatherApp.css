@@ -1,0 +1,76 @@
+.weatherApp {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 40px 20px 60px;
+    text-align: center;
+    background: linear-gradient(135deg, #eef5ff, #f8faff 55%, #e9f2ff);
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.appTitle {
+    margin: 0 0 8px;
+    color: #172554;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.appSubtitle {
+    margin: 0 0 28px;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.searchBox {
+    display: flex;
+    justify-content: center;
+}
+
+.searchForm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.searchForm .MuiTextField-root {
+    width: 280px;
+    background: white;
+    border-radius: 12px;
+}
+
+.searchForm .MuiOutlinedInput-root {
+    border-radius: 12px;
+}
+
+.searchForm .MuiButton-root {
+    height: 56px;
+    padding: 0 26px;
+    border-radius: 12px;
+    background: #2563eb;
+    font-weight: 700;
+    box-shadow: 0 5px 14px rgba(37, 99, 235, 0.22);
+}
+
+.searchForm .MuiButton-root:hover {
+    background: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+    .weatherApp {
+        padding: 30px 16px;
+    }
+
+    .appTitle {
+        font-size: 1.6rem;
+    }
+
+    .searchForm {
+        width: 100%;
+    }
+
+    .searchForm .MuiTextField-root {
+        width: 100%;
+    }
+}
